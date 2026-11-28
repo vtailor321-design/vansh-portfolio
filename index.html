@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vansh Tailor — Data &amp; Frontend Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#overview" class="brand">
+        <div class="logo-box">VT<span>.</span></div>
+        <div class="brand-text">
+          <strong>Vansh Tailor</strong>
+          <span>Data &amp; Frontend</span>
+        </div>
+      </a>
+
+      <nav class="nav-pills">
+        <a href="#overview">Overview</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="openCmdBtn" title="Command Palette (Ctrl + K)">
+          <i data-lucide="search"></i>
+          <span>Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="btn-white" id="openResumeBtn">
+          <i data-lucide="file-text"></i>
+          <span>Resume</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Bento Grid Overview -->
+    <section id="overview" class="bento-top">
+      <!-- Left: Hero Card -->
+      <div class="card hero-card">
+        <div class="status-badge">
+          <span class="dot"></span> Available for Data Analytics &amp; Frontend Roles
+        </div>
+        <h1>Vansh Tailor</h1>
+        <p class="subtitle">
+          <strong>Data Science &amp; Frontend Builder</strong> — turning messy workflows into smart, automated apps. Combining SQL analytics, Python automation, and clean web interfaces.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-accent" id="heroResumeBtn">
+            <i data-lucide="file-text"></i> View Resume
+          </button>
+          <button class="btn-dark" id="copyEmailBtn">
+            <i data-lucide="copy"></i> Copy Email
+          </button>
+          <button class="btn-dark mono-btn" id="heroCmdBtn">
+            &gt;_ Press Ctrl + K
+          </button>
+        </div>
+      </div>
+
+      <!-- Right: Education & Base Card -->
+      <div class="card edu-card">
+        <div class="edu-top-row">
+          <span class="section-micro">EDUCATION &amp; BASE</span>
+          <span class="loc-pill"><i data-lucide="map-pin"></i> Jaipur, Rajasthan</span>
+        </div>
+
+        <div class="edu-box">
+          <div>
+            <h3>IIT Madras</h3>
+            <p>BS in Data Science &amp; Applications</p>
+          </div>
+          <span class="badge-indigo">Pursuing</span>
+        </div>
+
+        <div class="edu-box">
+          <div>
+            <h3>Bachelor of Computer Applications</h3>
+            <p>Software Dev &amp; Database Systems</p>
+          </div>
+          <span class="badge-muted">BCA</span>
+        </div>
+
+        <div class="mini-stats">
+          <div class="stat-box">
+            <strong>4+</strong>
+            <span>Live Demos</span>
+          </div>
+          <div class="stat-box">
+            <strong class="accent-text">AI + Data</strong>
+            <span>Core Focus</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Toolkit -->
+    <section id="stack" class="card stack-card">
+      <div class="stack-header">
+        <div class="stack-title">
+          <i data-lucide="layers"></i>
+          <span>TECH STACK &amp; TOOLKIT</span>
+        </div>
+        <span class="stack-sub">Focused on Data Pipelines, AI Automation &amp; Responsive UIs</span>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-col">
+          <div class="stack-col-head"><span class="c-dot green"></span> DATA &amp; ANALYTICS</div>
+          <div class="pill-wrap">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Excel</span>
+          </div>
+        </div>
+
+        <div class="stack-col">
+          <div class="stack-col-head"><span class="c-dot indigo"></span> FRONTEND &amp; UI</div>
+          <div class="pill-wrap">
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="stack-col">
+          <div class="stack-col-head"><span class="c-dot amber"></span> AUTOMATION &amp; TOOLS</div>
+          <div class="pill-wrap">
+            <span class="skill-pill">AI Automation</span>
+            <span class="skill-pill">Python Scripting</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="projects-section">
+      <div class="projects-head">
+        <div>
+          <div class="eyebrow"><i data-lucide="play-circle"></i> INTERACTIVE VIDEO WALKTHROUGHS</div>
+          <h2>Featured Projects</h2>
+          <p>Hover to preview or click any card to watch the interactive 45s demo video.</p>
+        </div>
+        <div class="filter-tabs" id="filterTabs">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="AI Automation">AI Automation</button>
+          <button class="tab" data-filter="Data & Python">Data &amp; Python</button>
+          <button class="tab" data-filter="Frontend">Frontend</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- Contact CTA Card -->
+    <section id="contact" class="card cta-card">
+      <div class="cta-badge"><i data-lucide="sparkles"></i> Open for Internships &amp; Full-Time Roles</div>
+      <h2>Let's build something impactful.</h2>
+      <p>Looking for someone who can bridge Data Analytics, SQL systems, and clean frontend automation? Reach out directly.</p>
+      <div class="cta-actions">
+        <button class="btn-white" id="ctaCopyEmailBtn">
+          <i data-lucide="mail"></i> vanshtailor482@gmail.com
+        </button>
+        <button class="btn-dark" id="ctaResumeBtn">
+          <i data-lucide="file-text"></i> Inspect Resume
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Vansh Tailor • Built in Jaipur, Rajasthan</span>
+      <div class="footer-links">
+        <a href="https://github.com/vtailor321-design" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/vansh-tailor-4a699b293/" target="_blank">LinkedIn</a>
+        <button class="footer-cmd" id="footerCmdBtn">Ctrl + K</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive 45s Demo Video Modal -->
+  <div class="modal-overlay" id="demoModal">
+    <div class="modal-box demo-modal-box">
+      <div class="modal-header">
+        <div>
+          <span class="modal-cat" id="modalCategory">CATEGORY</span>
+          <h3 id="modalTitle">Project Title</h3>
+        </div>
+        <button class="icon-btn" id="closeDemoModal" aria-label="Close">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="demo-player" id="demoPlayer">
+        <div class="demo-screen" id="demoScreen"></div>
+        <div class="player-controls">
+          <button class="play-btn" id="playPauseBtn" aria-label="Play or Pause">
+            <i data-lucide="pause"></i>
+          </button>
+          <div class="scrubber-wrap">
+            <input type="range" id="demoScrubber" min="0" max="100" step="0.25" value="0" />
+            <div class="time-display">
+              <span id="currentTime">0:00</span> / <span>0:45</span>
+            </div>
+          </div>
+          <span class="scene-pill" id="sceneIndicator">SCENE 1/3</span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <p id="modalDesc"></p>
+        <div class="modal-footer">
+          <div class="pill-wrap" id="modalTech"></div>
+          <a href="#" target="_blank" class="btn-accent" id="modalGithub">
+            <i data-lucide="github"></i> View on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modern Dark Text Resume Popup + Get PDF -->
+  <div class="modal-overlay" id="resumeModal">
+    <div class="modal-box resume-modal-box">
+      <div class="modal-header">
+        <div>
+          <span class="modal-cat">CURRICULUM VITAE</span>
+          <h3>Vansh Tailor — Resume</h3>
+        </div>
+        <div class="resume-actions">
+          <a href="assets/resume.pdf" target="_blank" class="btn-accent">
+            <i data-lucide="file-down"></i> Get PDF
+          </a>
+          <button class="icon-btn" id="closeResumeModal" aria-label="Close">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="resume-scroll-area">
+        <div class="resume-dark-view">
+          <div class="rd-hero">
+            <div>
+              <h2>Vansh Tailor</h2>
+              <p class="rd-tagline">Data Analytics • Frontend Development • AI Automation</p>
+            </div>
+            <div class="rd-meta">
+              <span><i data-lucide="map-pin"></i> Jaipur, Rajasthan</span>
+              <span><i data-lucide="mail"></i> vanshtailor482@gmail.com</span>
+            </div>
+          </div>
+
+          <div class="rd-block">
+            <h4>ABOUT ME</h4>
+            <p>
+              Data Science student at <strong>IIT Madras (Hybrid Mode)</strong> and <strong>BCA</strong> undergraduate. I focus on turning raw data into clear insights using Python, MySQL, and Excel, while building responsive Frontend interfaces and practical AI automation workflows.
+            </p>
+          </div>
+
+          <div class="rd-block">
+            <h4>CORE SKILLS</h4>
+            <div class="rd-skills-grid">
+              <div class="rd-skill-card">
+                <span class="rd-skill-title">Frontend</span>
+                <div class="pill-wrap">
+                  <span class="skill-pill">HTML</span>
+                  <span class="skill-pill">CSS</span>
+                  <span class="skill-pill">JavaScript</span>
+                </div>
+              </div>
+              <div class="rd-skill-card">
+                <span class="rd-skill-title">Data &amp; Analytics</span>
+                <div class="pill-wrap">
+                  <span class="skill-pill">Python</span>
+                  <span class="skill-pill">MySQL</span>
+                  <span class="skill-pill">Excel</span>
+                </div>
+              </div>
+              <div class="rd-skill-card">
+                <span class="rd-skill-title">Automation</span>
+                <div class="pill-wrap">
+                  <span class="skill-pill">AI Automation</span>
+                  <span class="skill-pill">Python Scripting</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rd-block">
+            <h4>EDUCATION</h4>
+            <div class="rd-list">
+              <div class="rd-item">
+                <div>
+                  <strong>BS in Data Science &amp; Applications</strong>
+                  <p>IIT Madras (Hybrid Mode) — Python, Statistics, Discrete Math</p>
+                </div>
+                <span class="badge-indigo">Pursuing</span>
+              </div>
+              <div class="rd-item">
+                <div>
+                  <strong>Bachelor of Computer Applications (BCA)</strong>
+                  <p>Computer Based Statistics, Cloud Computing, Data Mining, Cyber Security</p>
+                </div>
+                <span class="badge-muted">Ongoing</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rd-block">
+            <h4>KEY PROJECTS</h4>
+            <div class="rd-list">
+              <div class="rd-item-col">
+                <strong>SQL Analytics — Text-to-SQL Studio</strong>
+                <p>Natural language &amp; voice-to-SQL web app connected to MySQL with auto database/table discovery, charts, and webcam admin face recognition.</p>
+              </div>
+              <div class="rd-item-col">
+                <strong>Smart Clinic Management System</strong>
+                <p>Python &amp; MySQL clinic portal with Doctor/Admin logins, automated PDF prescription &amp; billing invoices, and WhatsApp delivery.</p>
+              </div>
+              <div class="rd-item-col">
+                <strong>AI Voice Assistant</strong>
+                <p>Voice-activated Python assistant that sends WhatsApp messages, summarizes clipboard text, and performs screen analysis.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ctrl + K Command Palette -->
+  <div class="modal-overlay" id="cmdModal">
+    <div class="modal-box cmd-modal-box">
+      <div class="cmd-input-wrap">
+        <i data-lucide="search"></i>
+        <input type="text" id="cmdInput" placeholder="Type a command or search projects..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Email copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
